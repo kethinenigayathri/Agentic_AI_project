@@ -18,4 +18,5 @@ langchain
 openai
 pydantic
 tiktoken
+langchain-core
 

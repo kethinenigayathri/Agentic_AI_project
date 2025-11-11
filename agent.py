@@ -4,7 +4,7 @@ LangGraph Agent Workflow for Student Risk Analysis and Intervention Recommendati
 from typing import Dict, List, Any, TypedDict, Annotated
 from langgraph.graph import StateGraph, END
 from langchain_openai import ChatOpenAI
-from langchain.schema import HumanMessage, SystemMessage
+from langchain_core.messages import HumanMessage, SystemMessage
 import pandas as pd
 import numpy as np
 from datetime import datetime
